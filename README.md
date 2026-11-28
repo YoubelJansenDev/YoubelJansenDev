@@ -35,7 +35,7 @@
   </a>
   <!-- Ganti 'website-booking-klinik' sesuai nama repo aslimu di GitHub -->
   <a href="https://github.com/YoubelJansenDev/website-booking-klinik">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoubelJansenDev&repo=website-booking-klinik&theme=dracula&show_icons=true&border_radius=10" alt="Booking Klinik" />
+    <img src="[https://github-readme-stats.vercel.app/api/pin/?username=YoubelJansenDev&repo=website-booking-klinik&theme=dracula&show_icons=true&border_radius=10" alt="Booking Klinik](https://github.com/YoubelJansenDev/website-booking-dokter)" />
   </a>
 </div>
 
