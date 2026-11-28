@@ -33,9 +33,8 @@
   <a href="https://github.com/YoubelJansenDev/website-sewa-lapangan-badminton">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoubelJansenDev&repo=website-sewa-lapangan-badminton&theme=dracula&show_icons=true&border_radius=10" alt="SmashArena" />
   </a>
-  <!-- Ganti 'website-booking-klinik' sesuai nama repo aslimu di GitHub -->
-  <a href="https://github.com/YoubelJansenDev/website-booking-klinik">
-    <img src="[https://github-readme-stats.vercel.app/api/pin/?username=YoubelJansenDev&repo=website-booking-klinik&theme=dracula&show_icons=true&border_radius=10" alt="Booking Klinik](https://github.com/YoubelJansenDev/website-booking-dokter)" />
+  <a href="https://github.com/YoubelJansenDev/website-booking-dokter">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoubelJansenDev&repo=website-booking-dokter&theme=dracula&show_icons=true&border_radius=10" alt="Booking Klinik" />
   </a>
 </div>
 
