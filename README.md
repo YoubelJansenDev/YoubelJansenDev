@@ -11,7 +11,7 @@ Saat ini saya sedang mengembangkan kemampuan dengan tools baru, dan saya suka me
 
 <a href="https://youbeljansendev.github.io/website-profile/"><img src="https://img.shields.io/badge/Portofolio-0284c7?style=flat-square&logoColor=white" alt="Portofolio" /></a>
 <a href="mailto:youbeljansen5@gmail.com"><img src="https://img.shields.io/badge/Email-0f1f33?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/youbel-jansen"><img src="https://img.shields.io/badge/LinkedIn-0f1f33?style=flat-square" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/youbel-jansen"><img src="www.linkedin.com/in/youbel-jansen-2793a3288" /></a>
 <a href="https://www.instagram.com/h1kage_/"><img src="https://img.shields.io/badge/Instagram-0f1f33?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 </div>
